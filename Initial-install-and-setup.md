@@ -16,7 +16,7 @@ If your doing this from command line, next you want to change to that new direct
 
 `cd embyupdate`
 
-Now you want to download the latest zip from github. Go the the releases page, find the release you want, then right click on the link to the source zip. From the right click menu click on the Copy Link option (will depend on you browser). The from the command line run:
+Now you want to download the latest zip from github. Go the the releases page, find the release you want, then right click on the link to the source zip. From the right click menu click on the Copy Link option (will depend on your browser). Then from the command line run:
 
 `wget https://github.com/doonze/EmbyUpdate/archive/2.0.zip`
 
