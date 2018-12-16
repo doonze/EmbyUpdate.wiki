@@ -34,3 +34,6 @@ All you have to do to run the script the first time is issue the config command:
 
 The script will guide you through the config process. Once finished it will create the config file and run an update/install. You only have to do this once. In the future you will only need to run the config command again if you went to change a configuration option.
 
+Once unzipped remove the zip file to keep things nice a tidy:
+
+`rm 2.0.zip`
