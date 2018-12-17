@@ -48,7 +48,7 @@ Just hit enter here unless you need to have the server started manually after in
 Do we need to manually start the server after install? (Likely only needed for Arch.) [y/N]
 ```
 
-Defalut is yes. Unless you have a reason you don't want to keep the script updated, just hit enter. This will only update to Stable releases, beta releases will be ignored. I have no desire to change this behavior as I don't plan on keeping an up to date beta version. Only time I'll release beta's is if I'm doing major changes that need testing.
+Unless you have a reason you don't want to keep the script updated, just hit enter on this next one. This will only update to Stable releases, beta releases will be ignored. I have no desire to change this behavior as I don't plan on keeping an up to date beta version. Only time I'll release beta's is if I'm doing major changes that need testing. Default is yes
 
 ```
 Keep EmbyUpdate (this script) up to date with latest version? [Y/n]
