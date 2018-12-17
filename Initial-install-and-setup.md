@@ -37,3 +37,13 @@ The script will guide you through the config process. Once finished it will crea
 Once unzipped remove the zip file to keep things nice and tidy:
 
 `rm 2.0.zip`
+
+## Setup
+
+Once you have the files unzipped in your desired directory, simply run the below command to create the initial config file. 
+```
+python3 embyupdate.py --config
+```
+If you try to run the script before running the config command it will tell you to run the config command first and exit. You only have to run config command the very first time, once it's created you never have to run it again. However if you ever want to make any changes to the configuration you can run it on demand at any time. It will save any changes and run a update attempt with the new settings.
+
+See the configuration page for more info on the config options. 
