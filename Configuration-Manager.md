@@ -67,6 +67,5 @@ Script (EmbyUpdate) will be automatically updated!
 Please review above choices and type CONFIRM to continue or c to cancel update and install! [CONFIRM/c]
 ```
 
-You can invoke the config interface at any time with -c or --config, any changes you choose will be updated and the installer ran. After inital creation you'll only have need to rerun it if you want to change something. Otherwise normal usage is listed below
 
 
