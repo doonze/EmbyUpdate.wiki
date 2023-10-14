@@ -1,11 +1,19 @@
-# Self-update...update
+**TODO's:**
 
-I would like to split all the different functions out into separate scripts that are all called by the main master script. This should allow me to be able to better control what modules run when and why. For example currently the app has to have a full run to update to a new app version. It then has to be ran again, or user has to wait for next scheduled run, before the changes are implemented.
+## Version locking and fallback
 
-What I'd like to do instead is always check for a script update first, update the script if there is an update, then run the script again. 
+I'd like to add a module, likely called from the command line, that opens a dialog listing the last 5 versions of either Beta or Stable depending on user's choices. You would then have the option to choose a previous version and lock the app to that version until you "unlock" it. 
 
-# Version locking and fallback
+The use-case for this would be if a bad update was released, and the user needed/wanted to fall back to an older version until the issues were resolved. Or if they lost certain functionality and would rather have a specific version instead of the newest versions.
 
-I'd like to add a module, likely called from the command line, that opens a dialog listing the last 5 versions of either Beta or Stable depending on users choices. You would then have the option to choose a previous version and lock the app to that version until you "unlock" it. 
+## Reading the current version from the local file system
 
-The use-case for this would be if a bad update was released, and the user needed/wanted to fall back to an older version until the issues were resolved. Or if they lost certain functionality and would rather have a specific version instead of the newest versions.     
+I've found where Emby keeps its version locally on Debian. I plan on using it as a fallback for when the system is down or not available to feed me the latest installed version. 
+
+***
+**DONE:**
+
+
+## Self-update...update
+
+This has been done. The app keeps itself up to date, and the first thing it does is check to see if there is a more recent version. If there is, it downloads it, installs it, and restarts itself from the top. So any changes I roll out become active on that very run. 
